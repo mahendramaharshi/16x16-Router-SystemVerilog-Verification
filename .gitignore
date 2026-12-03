@@ -1,0 +1,8 @@
+work/
+simv*
+csrc/
+*.vcd
+*.wlf
+*.ucdb
+transcript
+results/*.log
